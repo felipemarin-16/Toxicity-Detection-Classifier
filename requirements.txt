@@ -1,0 +1,6 @@
+torch>=2.0
+datasets
+huggingface_hub
+scikit-learn
+pandas
+matplotlib
